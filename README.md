@@ -6,7 +6,7 @@
   <a href="#claude-code"><img src="https://img.shields.io/badge/Claude_Code-plugin-292b29?style=flat-square" alt="Claude Code plugin"></a>
   <a href="#tools"><img src="https://img.shields.io/badge/MCP-17_tools-eb7945?style=flat-square" alt="17 MCP tools"></a>
   <a href="#connect-another-client"><img src="https://img.shields.io/badge/Transport-Streamable_HTTP-556c64?style=flat-square" alt="Streamable HTTP transport"></a>
-  <a href=".claude-plugin/marketplace.json"><img src="https://img.shields.io/badge/Package-v1.1.1-846d60?style=flat-square" alt="Package version 1.1.1"></a>
+  <a href=".claude-plugin/marketplace.json"><img src="https://img.shields.io/badge/Package-v1.2.0-846d60?style=flat-square" alt="Package version 1.2.0"></a>
   <a href="#access-and-permissions"><img src="https://img.shields.io/badge/Public_reads-no_token-556c64?style=flat-square" alt="Public reading needs no token"></a>
   <a href="LICENSE.md"><img src="https://img.shields.io/badge/License-service_use-77766f?style=flat-square" alt="Service-use license"></a>
 </p>
@@ -32,6 +32,21 @@ TrustCertia helps founders, developers, agencies and AI agents inspect public we
 Remote Streamable HTTP endpoint: `https://mcp.trustcertia.com/mcp`.
 
 Public API base: `https://api.trustcertia.com/api`. The original `https://trustcertia.com/mcp` remains available for existing installations. Both addresses route to the same TrustCertia application.
+
+## Free Claude skills
+
+Three free skills ship with the plugin (`plugins/trustcertia/skills/`). They work with any Claude client that supports skills and call only TrustCertia's public, no-token API.
+
+| Skill | What it does |
+|---|---|
+| [`security-questionnaire-answerer`](plugins/trustcertia/skills/security-questionnaire-answerer/SKILL.md) | Drafts security questionnaire answers only from facts you can back up, with a source on every answer and blanks where there is no evidence |
+| [`website-trust-check`](plugins/trustcertia/skills/website-trust-check/SKILL.md) | Runs the free trust check and AI visibility check on any website and explains every finding with the exact fix |
+| [`vendor-review-prep`](plugins/trustcertia/skills/vendor-review-prep/SKILL.md) | Prepares you for a customer security review: checklist, top gaps and an evidence pack outline mapped to SOC 2 and ISO 27001 areas |
+
+**Claude Code:** installing the plugin (below) adds the skills. Or copy a skill folder into `~/.claude/skills/`.
+**Claude.ai / Claude Desktop:** download the folder as a ZIP and upload it under Settings, Capabilities, Skills.
+
+The skills never describe anything as certified or compliant: only a licensed CPA firm issues SOC 2 reports and only an accredited certification body issues ISO 27001 certificates.
 
 ## Claude Code
 
