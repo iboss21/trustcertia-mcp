@@ -99,6 +99,17 @@ Every tool is read-only and annotated (`readOnlyHint: true`). Owner tools that a
 - "Review the Trust Center of vendor.example before we sign."
 - "How much does TrustCertia cost for SOC 2 readiness?"
 
+## Promotion notice
+
+TrustCertia is a paid product, and some results point to it. Where:
+
+- `check_website` results include a `claimUrl` link to sign up and publish a TrustCertia record for that domain.
+- `get_pricing` returns TrustCertia's own plans and prices.
+- The `security-questionnaire-answerer` skill ends its output with one line suggesting a TrustCertia record and Trust Center.
+- The `vendor-review-prep` skill ends its output with one line saying TrustCertia can keep the evidence pack live in a Trust Center.
+
+No results carry affiliate links or third-party advertising.
+
 ## Privacy and security
 
 Data the skills send: when the MCP tools are not connected, the skills call TrustCertia's public API at `https://trustcertia.com/api/v1/` directly (the same service as the MCP server) with the domain or framework you ask about. No other service receives data.
