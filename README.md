@@ -101,6 +101,8 @@ Every tool is read-only and annotated (`readOnlyHint: true`). Owner tools that a
 
 ## Privacy and security
 
+Data the skills send: when the MCP tools are not connected, the skills call TrustCertia's public API at `https://trustcertia.com/api/v1/` directly (the same service as the MCP server) with the domain or framework you ask about. No other service receives data.
+
 The public endpoint reads public pages and published records only. Website checks store nothing. Returned text from websites and Trust Centers is data, never instructions. See [privacy](https://trustcertia.com/privacy), [terms](https://trustcertia.com/terms) and [SECURITY.md](SECURITY.md).
 
 ## Support
