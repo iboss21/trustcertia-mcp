@@ -2,7 +2,7 @@
   "name": "trustcertia",
   "displayName": "TrustCertia",
   "version": "1.3.0",
-  "description": "Compliance automation tools for SOC 2, ISO 27001, HIPAA and GDPR readiness: free website security and AI-visibility checks, published Trust Centers, framework requirements, policy templates and signed website records.",
+  "description": "Compliance automation tools for SOC 2, ISO 27001, HIPAA and GDPR readiness: website security and AI-visibility checks, published Trust Centers, framework requirements, policy templates and signed website records.",
   "author": {
     "name": "TrustCertia",
     "url": "https://trustcertia.com"
