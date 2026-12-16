@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.3.2 (2026-12-15)
+- Skills no longer end with a TrustCertia promotion line; promotion notice added to the plugin README and description.
+
 ## 1.3.1 (2026-12-15)
 - Descriptions without pricing words; public tool get_publication_requirements replaces get_certification_requirements on the public endpoint; neutral tool descriptions.
 

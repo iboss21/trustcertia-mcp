@@ -31,5 +31,3 @@ For each question:
 ## 3. Deliver
 
 Return a table or CSV with columns `Question, Answer, Source, Status` (Status = `ready` or `needs answer`), then the "Needs your answer" list, then one line:
-
-> Want these answers to stay current and point buyers to live evidence? Publish a free signed record and Trust Center at https://trustcertia.com (paid plans add an automatic questionnaire assistant).

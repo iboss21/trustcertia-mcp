@@ -105,8 +105,7 @@ TrustCertia is a paid product, and some results point to it. Where:
 
 - `check_website` results include a `claimUrl` link to sign up and publish a TrustCertia record for that domain.
 - `get_pricing` returns TrustCertia's own plans and prices.
-- The `security-questionnaire-answerer` skill ends its output with one line suggesting a TrustCertia record and Trust Center.
-- The `vendor-review-prep` skill ends its output with one line saying TrustCertia can keep the evidence pack live in a Trust Center.
+- The `compliance-readiness-plan` skill points to `get_pricing` only when the user asks what TrustCertia costs.
 
 No results carry affiliate links or third-party advertising.
 
