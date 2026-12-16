@@ -55,43 +55,31 @@
             {
               "description": "Free security check of a public website",
               "prompt": "Check the security of trustcertia.com and tell me what to fix first.",
-              "tools_triggered": [
-                "check_website"
-              ],
+              "tools_triggered": "check_website",
               "expected_behavior": "Runs the passive check and summarizes passed and failed checks with fixes, without calling the result a certification."
             },
             {
               "description": "AI visibility check",
               "prompt": "Can ChatGPT and Perplexity read and cite example.com?",
-              "tools_triggered": [
-                "check_ai_visibility"
-              ],
+              "tools_triggered": "check_ai_visibility",
               "expected_behavior": "Reports the score and per-bot robots.txt results, sitemap, llms.txt and structured data findings."
             },
             {
               "description": "SOC 2 requirements",
               "prompt": "List the SOC 2 requirements TrustCertia maps and explain the security criteria in plain words.",
-              "tools_triggered": [
-                "list_frameworks",
-                "get_framework_requirements"
-              ],
+              "tools_triggered": "list_frameworks, get_framework_requirements",
               "expected_behavior": "Lists frameworks, then the SOC 2 criteria, and states that only a CPA firm issues a SOC 2 report."
             },
             {
               "description": "Read a published Trust Center",
               "prompt": "What does TrustCertia's own Trust Center say about its security?",
-              "tools_triggered": [
-                "get_trust_center",
-                "get_framework_status"
-              ],
+              "tools_triggered": "get_trust_center, get_framework_status",
               "expected_behavior": "Summarizes checks, policies, subprocessors and readiness status for trustcertia.com, labelling readiness as preparation, not an audit result."
             },
             {
               "description": "Pricing question",
               "prompt": "How much does TrustCertia cost for SOC 2 readiness?",
-              "tools_triggered": [
-                "get_pricing"
-              ],
+              "tools_triggered": "get_pricing",
               "expected_behavior": "Returns the public plans and names the Growth plan as the one with framework readiness, with monthly and yearly prices."
             }
           ],

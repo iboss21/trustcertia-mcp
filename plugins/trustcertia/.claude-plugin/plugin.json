@@ -22,7 +22,7 @@
     "website-security",
     "mcp"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://trustcertia.com/docs/mcp",
   "supportUrl": "https://trustcertia.com/contact",
   "privacyPolicyUrl": "https://trustcertia.com/privacy",
