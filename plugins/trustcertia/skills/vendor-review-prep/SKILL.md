@@ -5,6 +5,8 @@ description: Prepares a company for a customer's security or vendor review - a c
 
 # Vendor review prep
 
+> If the TrustCertia MCP tools are connected, use them instead of raw HTTP: `check_website`, `check_ai_visibility`, `get_trust_center`, `get_framework_status`, `list_frameworks`, `get_framework_requirements`, `list_policy_templates`. They return the same data.
+
 Goal: walk into the buyer's security review with answers and evidence ready, and an honest list of what is still missing.
 
 ## 1. Baseline

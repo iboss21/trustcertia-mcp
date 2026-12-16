@@ -1,18 +1,17 @@
 # Directory submission status
 
-Prepared 2026-10-14. Not submitted or approved.
+Updated 2026-12-15 for version 1.3.0. Submissions use only the public, no-auth endpoint
+`https://mcp.trustcertia.com/mcp/public` (18 read-only tools, each with a title and `readOnlyHint`).
 
-The publisher-maintained Claude marketplace package is separate from Anthropic's reviewed directory. The portable package uses public/no-auth tools by default. Private tools use personal bearer tokens, not OAuth.
+| Directory | How | Status |
+|---|---|---|
+| Claude Code marketplace | this repo (`.claude-plugin/marketplace.json`) | live on push |
+| Codex marketplace | this repo (`.agents/plugins/marketplace.json`) | live on push |
+| Official MCP Registry | `server.json`, `com.trustcertia/trustcertia`, HTTP proof at trustcertia.com/.well-known/mcp-registry-auth | see tracker |
+| Claude Connectors Directory | claude.ai/directory/manage, MCP connector + Plugin bundle | founder account |
+| OpenAI plugins (ChatGPT, Codex) | platform.openai.com/plugins, ZIP from `scripts/build-openai-zip.sh` | needs verified org and a demo video |
+| Cursor Marketplace | cursor.com/marketplace/publish, public repo link | founder account |
+| Glama | `glama.json`, claim with GitHub | founder sign-in |
 
-OpenAI public submission requires the appropriate verified organization/developer identity, a registered remote connection, tool scanning and test cases, domain challenge where required, and listing/privacy/terms/support information. Current documentation says fixed API-key authentication is not supported in the submission portal's connection form. Implement and test OAuth before submitting private tools through that flow. Do not fabricate an app ID or approval.
-
-For Claude's reviewed directory, test the connector in the target account, confirm current authentication requirements and submit the listing and test instructions through its portal.
-
-Sources:
-
-- https://developers.openai.com/plugins/build/plugins
-- https://developers.openai.com/plugins/deploy/submission
-- https://developers.openai.com/plugins/deploy/app-review
-- https://claude.com/resources/articles/build-plugins-for-claude
-
-No customer accounts, credentials, owner personal details or restricted evidence belong in review artifacts.
+Owner tools (workspace changes) stay off public listings until OAuth 2.1 is added; directories do not accept fixed bearer tokens.
+No credentials, customer data or test accounts belong in this repository or in listing text.

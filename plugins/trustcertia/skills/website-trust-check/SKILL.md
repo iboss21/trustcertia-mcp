@@ -5,6 +5,8 @@ description: Runs a free, passive trust and AI-visibility check on any public we
 
 # Website trust check
 
+> If the TrustCertia MCP tools are connected, use them instead of raw HTTP: `check_website`, `check_ai_visibility`, `get_trust_center`, `get_framework_status`, `list_frameworks`, `get_framework_requirements`, `list_policy_templates`. They return the same data.
+
 ## 1. Run the two checks
 
 Both read public pages only and store nothing.

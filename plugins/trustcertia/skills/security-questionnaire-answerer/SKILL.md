@@ -5,6 +5,8 @@ description: Drafts answers to a security questionnaire (SIG Lite, CAIQ, a custo
 
 # Security questionnaire answerer
 
+> If the TrustCertia MCP tools are connected, use them instead of raw HTTP: `check_website`, `check_ai_visibility`, `get_trust_center`, `get_framework_status`, `list_frameworks`, `get_framework_requirements`, `list_policy_templates`. They return the same data.
+
 Answer every question only from facts you can point to. A wrong "yes" in a questionnaire becomes a contract promise, so an honest blank beats a confident guess.
 
 ## 1. Collect the facts first

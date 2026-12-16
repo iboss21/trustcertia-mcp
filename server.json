@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.trustcertia/trustcertia",
+  "title": "TrustCertia",
+  "description": "Compliance tools: website security checks, Trust Centers, SOC 2 and ISO 27001 requirements.",
+  "version": "1.3.0",
+  "repository": {
+    "url": "https://github.com/iboss21/trustcertia-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://trustcertia.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.trustcertia.com/mcp/public"
+    }
+  ]
+}

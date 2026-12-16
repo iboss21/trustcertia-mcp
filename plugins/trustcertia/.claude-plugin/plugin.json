@@ -1,1 +1,30 @@
-{"name":"trustcertia","version":"1.2.0","description":"Signed website evidence and owner-authorized project setup through scoped MCP tools.","author":{"name":"TrustCertia","url":"https://trustcertia.com"},"homepage":"https://trustcertia.com","repository":"https://github.com/iboss21/trustcertia-mcp","license":"Proprietary","keywords":["mcp","website-evidence","domain-ownership"]}
+{
+  "name": "trustcertia",
+  "displayName": "TrustCertia",
+  "version": "1.3.0",
+  "description": "Compliance automation tools for SOC 2, ISO 27001, HIPAA and GDPR readiness: free website security and AI-visibility checks, published Trust Centers, framework requirements, policy templates and signed website records.",
+  "author": {
+    "name": "TrustCertia",
+    "url": "https://trustcertia.com"
+  },
+  "homepage": "https://trustcertia.com/docs/mcp",
+  "repository": "https://github.com/iboss21/trustcertia-mcp",
+  "license": "MIT",
+  "keywords": [
+    "compliance",
+    "soc2",
+    "iso27001",
+    "hipaa",
+    "gdpr",
+    "security-questionnaire",
+    "trust-center",
+    "vendor-risk",
+    "website-security",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://trustcertia.com/docs/mcp",
+  "supportUrl": "https://trustcertia.com/contact",
+  "privacyPolicyUrl": "https://trustcertia.com/privacy",
+  "termsOfServiceUrl": "https://trustcertia.com/terms"
+}

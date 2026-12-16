@@ -1,0 +1,20 @@
+{
+  "name": "trustcertia",
+  "interface": {
+    "displayName": "TrustCertia"
+  },
+  "plugins": [
+    {
+      "name": "trustcertia",
+      "source": {
+        "source": "local",
+        "path": "./plugins/trustcertia"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

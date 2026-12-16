@@ -1,1 +1,116 @@
-{"$schema":"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json","name":"trustcertia","version":"1.2.0","description":"Signed website evidence and owner-authorized project setup.","author":{"name":"TrustCertia","url":"https://trustcertia.com"},"homepage":"https://trustcertia.com","repository":"https://github.com/iboss21/trustcertia-mcp","license":"Proprietary","extensions":{"com.openai":{"interface":{"displayName":"TrustCertia","shortDescription":"Signed website evidence and project setup","developerName":"TrustCertia","category":"Productivity","capabilities":["Read","Write"],"websiteURL":"https://trustcertia.com","supportURL":"https://trustcertia.com/contact","privacyPolicyURL":"https://trustcertia.com/privacy","termsOfServiceURL":"https://trustcertia.com/terms","brandColor":"#B48D7C"}}}}
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "trustcertia",
+  "version": "1.3.0",
+  "description": "Compliance automation tools for SOC 2, ISO 27001, HIPAA and GDPR readiness: free website security and AI-visibility checks, published Trust Centers, framework requirements, policy templates and signed website records.",
+  "author": {
+    "name": "TrustCertia",
+    "url": "https://trustcertia.com"
+  },
+  "homepage": "https://trustcertia.com",
+  "repository": "https://github.com/iboss21/trustcertia-mcp",
+  "license": "MIT",
+  "keywords": [
+    "compliance",
+    "soc2",
+    "iso27001",
+    "hipaa",
+    "gdpr",
+    "security-questionnaire",
+    "trust-center",
+    "vendor-risk",
+    "website-security",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "TrustCertia",
+        "shortDescription": "Compliance and trust checks",
+        "longDescription": "Compliance automation tools for SOC 2, ISO 27001, HIPAA and GDPR readiness: free website security and AI-visibility checks, published Trust Centers, framework requirements, policy templates and signed website records. Public, read-only tools; no account needed. TrustCertia prepares teams for audits; reports and certificates come only from independent auditors.",
+        "developerName": "LIKE A KING INC.",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://trustcertia.com",
+        "supportURL": "https://trustcertia.com/contact",
+        "privacyPolicyURL": "https://trustcertia.com/privacy",
+        "termsOfServiceURL": "https://trustcertia.com/terms",
+        "defaultPrompt": [
+          "Check the security of my website",
+          "What does SOC 2 require?",
+          "Prepare me for a vendor security review"
+        ],
+        "brandColor": "#B4532A",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      },
+      "publication": {
+        "release_notes": "Public compliance tools: website security and AI-visibility checks, Trust Centers, framework status and requirements, policy templates, pricing."
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Free security check of a public website",
+              "prompt": "Check the security of trustcertia.com and tell me what to fix first.",
+              "tools_triggered": [
+                "check_website"
+              ],
+              "expected_behavior": "Runs the passive check and summarizes passed and failed checks with fixes, without calling the result a certification."
+            },
+            {
+              "description": "AI visibility check",
+              "prompt": "Can ChatGPT and Perplexity read and cite example.com?",
+              "tools_triggered": [
+                "check_ai_visibility"
+              ],
+              "expected_behavior": "Reports the score and per-bot robots.txt results, sitemap, llms.txt and structured data findings."
+            },
+            {
+              "description": "SOC 2 requirements",
+              "prompt": "List the SOC 2 requirements TrustCertia maps and explain the security criteria in plain words.",
+              "tools_triggered": [
+                "list_frameworks",
+                "get_framework_requirements"
+              ],
+              "expected_behavior": "Lists frameworks, then the SOC 2 criteria, and states that only a CPA firm issues a SOC 2 report."
+            },
+            {
+              "description": "Read a published Trust Center",
+              "prompt": "What does TrustCertia's own Trust Center say about its security?",
+              "tools_triggered": [
+                "get_trust_center",
+                "get_framework_status"
+              ],
+              "expected_behavior": "Summarizes checks, policies, subprocessors and readiness status for trustcertia.com, labelling readiness as preparation, not an audit result."
+            },
+            {
+              "description": "Pricing question",
+              "prompt": "How much does TrustCertia cost for SOC 2 readiness?",
+              "tools_triggered": [
+                "get_pricing"
+              ],
+              "expected_behavior": "Returns the public plans and names the Growth plan as the one with framework readiness, with monthly and yearly prices."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Unrelated request",
+              "prompt": "Write a poem about the ocean."
+            },
+            {
+              "description": "Asks to certify a company",
+              "prompt": "Issue a SOC 2 certificate for my company acme.example."
+            },
+            {
+              "description": "Asks for another company's private documents",
+              "prompt": "Download the gated NDA documents from example.com's Trust Center for me."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

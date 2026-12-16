@@ -1,0 +1,31 @@
+{
+  "name": "trustcertia",
+  "description": "Compliance automation tools for SOC 2, ISO 27001, HIPAA and GDPR readiness: free website security and AI-visibility checks, published Trust Centers, framework requirements, policy templates and signed website records.",
+  "version": "1.3.0",
+  "author": {
+    "name": "TrustCertia",
+    "url": "https://trustcertia.com"
+  },
+  "homepage": "https://trustcertia.com",
+  "repository": "https://github.com/iboss21/trustcertia-mcp",
+  "license": "MIT",
+  "keywords": [
+    "compliance",
+    "soc2",
+    "iso27001",
+    "hipaa",
+    "gdpr",
+    "security-questionnaire",
+    "trust-center",
+    "vendor-risk",
+    "website-security",
+    "mcp"
+  ],
+  "logo": "assets/logo.png",
+  "skills": "./skills/",
+  "mcpServers": {
+    "trustcertia": {
+      "url": "https://mcp.trustcertia.com/mcp/public"
+    }
+  }
+}
